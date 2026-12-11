@@ -298,6 +298,8 @@ A curated list for some recommendatory online tools and resources.
 <span id = "document"></span>
 ## Document
 
+[Bulk QR Code Generator](https://bulkqrcodegenerator.art/bulk-qr-code-generator-from-excel) Spreadsheet rows to QR PDFs; generation/export require sign-in and sufficient credits.
+
 [Mathcha](https://www.mathcha.io/editor) Online formula and diagram editor.
 
 [OverLeaf](https://www.overleaf.com/login) Online LaTex editor.
