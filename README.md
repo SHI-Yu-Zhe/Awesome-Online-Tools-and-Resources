@@ -320,6 +320,8 @@ A curated list for some recommendatory online tools and resources.
 
 [PlanetB](http://www.planetb.ca/syntax-highlight-word) Online code syntax-highlight generator for MS Doc.
 
+[SnapHTML](https://snaphtml.one/) Online HTML/URL to PDF, PNG, and JPG converter; sign-in required.
+
 [WonderCV](https://www.wondercv.com/) Online CV generator. (中文/English)
 
 [ezyZip](https://www.ezyzip.com/unzip-files-online.html) Online zipfile extractor.
