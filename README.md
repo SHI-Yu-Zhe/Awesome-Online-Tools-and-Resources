@@ -330,6 +330,8 @@ A curated list for some recommendatory online tools and resources.
 <span id = "mm"></span>
 ## MultiMedia
 
+[SCloudConvert](https://scloudconvert.com) Free online SoundCloud to MP3 audio converter in the browser.
+
 [GreasyFork](https://greasyfork.org/zh-CN) Tampermonkey scripts repository.
 
 [Audio Converter](https://online-audio-converter.com/) Online audio converter.
