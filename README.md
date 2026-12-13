@@ -302,6 +302,8 @@ A curated list for some recommendatory online tools and resources.
 
 [OverLeaf](https://www.overleaf.com/login) Online LaTex editor.
 
+[PDF to 200KB](https://getcompresspdfto200kb.com/compress-pdf-to-200kb/) Free browser-based PDF compression toward 200,000 bytes; check readability and the receiving form because reaching the target is not guaranteed.
+
 [Templates](https://www.overleaf.com/latex/templates) LaTex templates.
 
 [HUST-Templates](https://github.com/YuzheSHI/HUST-Lab_Reports-and-Assignments-LaTex-Templates) LaTex templates for HUST.
