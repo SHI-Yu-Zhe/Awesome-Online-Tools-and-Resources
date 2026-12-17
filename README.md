@@ -13,6 +13,8 @@ A curated list for some recommendatory online tools and resources.
 
 *[Programming](#programming)
 
+*[URL Utilities](#url-utilities)
+
 *[Plot](#plot)
 
 *[Document](#document)
@@ -251,6 +253,14 @@ A curated list for some recommendatory online tools and resources.
 [Mokit](https://mockittapp.wondershare.com) Online Product Prototype Editor.
 
 [Regex=>NFA](https://cyberzhg.github.io/toolbox/regex2nfa) Online Regular Language to NFA/DFA Convertor.
+
+*[Back to Top](#c)
+
+
+<span id = "url-utilities"></span>
+## URL Utilities
+
+[ShortURL Wiki](https://shorturl.wiki/en/) Free URL shortener with downloadable QR codes.
 
 *[Back to Top](#c)
 
