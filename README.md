@@ -312,6 +312,8 @@ A curated list for some recommendatory online tools and resources.
 
 [Combinepdf](https://combinepdf.com/) Online PDF Combiner.
 
+[CompressPDF.dev](https://compresspdf.dev/) Free online PDF compressor.
+
 [Sejda](https://www.sejda.com/) Online PDF Editor.
 
 [SmallPDF](https://smallpdf.com/) Online PDF Editor.
