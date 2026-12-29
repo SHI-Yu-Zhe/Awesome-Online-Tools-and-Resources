@@ -330,23 +330,25 @@ A curated list for some recommendatory online tools and resources.
 <span id = "mm"></span>
 ## MultiMedia
 
-[GreasyFork](https://greasyfork.org/zh-CN) Tampermonkey scripts repository.
-
 [Audio Converter](https://online-audio-converter.com/) Online audio converter.
 
 [Cloud Convert](https://cloudconvert.com/) Online multiple converters. 
 
-[OCRMaker](http://ocrmaker.com/) Online Optical Character Recognizer.
-
-[OCR API](https://ocr.space/) Online Optical Character Recognizer.
-
-[Office](https://www.office.com/) MS Office Online.
-
-[HTML5up](https://html5up.net/) Website templates and CSS element libraries.
-
 [epub2pdf](https://convertio.co/zh/epub-pdf/) Online epub to pdf converter.
 
 [Forto](https://www.fotor.com/cn/features/collage.html) Online Photo Structurizer.
+
+[GreasyFork](https://greasyfork.org/zh-CN) Tampermonkey scripts repository.
+
+[HTML5up](https://html5up.net/) Website templates and CSS element libraries.
+
+[LobbyClip Photo Layout](https://www.lobbyclip.com/) Free two-photo layout preview and PNG download without signup; separate AI video generation is paid.
+
+[OCR API](https://ocr.space/) Online Optical Character Recognizer.
+
+[OCRMaker](http://ocrmaker.com/) Online Optical Character Recognizer.
+
+[Office](https://www.office.com/) MS Office Online.
 
 
 *[Back to Top](#c)
